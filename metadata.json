@@ -1,0 +1,8 @@
+{
+  "name": "Victória Net",
+  "description": "Uma solução avançada de túnel VPN e otimização de rede para Unitel e Africell, garantindo privacidade e acesso irrestrito.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
